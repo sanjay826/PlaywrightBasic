@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Registration Form</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 40px;
+    }
+
+    .registration-form {
+      max-width: 720px;
+      margin: auto;
+      background: #ffffff;
+      padding: 30px 40px;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #2f2f2f;
+    }
+
+    .form-group {
+      margin-bottom: 18px;
+    }
+
+    .field-label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #444;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    input[type="file"] {
+      padding: 4px;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .form-row .form-group {
+      flex: 1;
+      min-width: 200px;
+    }
+
+    /* ===== Checkbox & Radio Alignment ===== */
+    .checkbox-group,
+    .radio-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .checkbox-group input,
+    .radio-group input {
+      width: auto;
+      margin: 0;
+      flex-shrink: 0;
+    }
+
+    .checkbox-group label,
+    .radio-group label {
+      margin: 0;
+      font-weight: normal;
+      cursor: pointer;
+    }
+
+    button {
+      width: 100%;
+      margin-top: 20px;
+      padding: 12px;
+      background: #007bff;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    @media (max-width: 600px) {
+      .form-row {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="registration-form">
+    <h2>Student Registration</h2>
+
+    <form>
+      <div class="form-row">
+        <div class="form-group">
+          <label class="field-label">First Name</label>
+          <input type="text" required />
+        </div>
+
+        <div class="form-group">
+          <label class="field-label">Last Name</label>
+          <input type="text" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="field-label">Email</label>
+          <input type="email" required />
+        </div>
+
+        <div class="form-group">
+          <label class="field-label">Phone</label>
+          <input type="tel" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="field-label">Username</label>
+          <input type="text" />
+        </div>
+
+        <div class="form-group">
+          <label class="field-label">Password</label>
+          <input type="password" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="field-label">Confirm Password</label>
+        <input type="password" />
+      </div>
+
+      <!-- Gender (Radio Buttons) -->
+      <div class="form-group">
+        <label class="field-label">Gender</label>
+
+        <div class="radio-group">
+          <input type="radio" id="male" name="gender" value="Male" />
+          <label for="male">Male</label>
+        </div>
+
+        <div class="radio-group">
+          <input type="radio" id="female" name="gender" value="Female" />
+          <label for="female">Female</label>
+        </div>
+
+        <div class="radio-group">
+          <input type="radio" id="other" name="gender" value="Other" />
+          <label for="other">Other</label>
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label class="field-label">Date of Birth</label>
+          <input type="date" />
+        </div>
+
+        <div class="form-group">
+          <label class="field-label">Upload Photo</label>
+          <input type="file" accept="image/*" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label class="field-label">Address</label>
+        <textarea rows="3"></textarea>
+      </div>
+
+      <!-- Hobbies -->
+      <div class="form-group">
+        <label class="field-label">Hobbies</label>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="cricket" />
+          <label for="cricket">Cricket Play</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="horse" />
+          <label for="horse">Horse Riding</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="swimming" />
+          <label for="swimming">Swimming</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="cycling" />
+          <label for="cycling">Cycling</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="singing" />
+          <label for="singing">Singing</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="reading" />
+          <label for="reading">Reading Book</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="gossip" />
+          <label for="gossip">Gossip</label>
+        </div>
+
+        <div class="checkbox-group">
+          <input type="checkbox" id="fight" />
+          <label for="fight">Fight</label>
+        </div>
+      </div>
+
+      <!-- Consent -->
+      <div class="checkbox-group">
+        <input type="checkbox" id="consent" required />
+        <label for="consent">I agree to the terms and privacy policy</label>
+      </div>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</body>
+</html>
